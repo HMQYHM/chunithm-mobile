@@ -16,6 +16,8 @@ CHUNITHM Mobile 是一个独立的 Unity 移动端项目，目标是把 CHUNITHM
 - [Skin Studio 工作流程](docs/skin-studio/SKIN-STUDIO-WORKFLOW.zh-CN.md)
 - [Skin Studio 源码归档](releases/CHUNITHM-Mobile-SkinStudio-0.3.4-source.zip)
 - [完整示例皮肤包](releases/CHUNITHM-Mobile-SkinStudio-Complete-Example-0.3.4.zip)
+- [0.5.1 示例皮肤包（Live2D、音符、判定、轨道）](releases/CHUNITHM-Mobile-SkinStudio-Example-0.5.1.zip)
+- [AI 皮肤创作提示词（简体中文）](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.zh-CN.md) · [English](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.en.md) · [日本語](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.ja.md)
 
 Android APK 使用项目调试密钥签名。iOS IPA 未签名，须在 Xcode 使用自己的 Apple 开发者账号、Team 与 provisioning profile 签名后安装。HarmonyOS HAP 已签名。
 

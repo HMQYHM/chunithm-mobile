@@ -65,3 +65,10 @@
 - HarmonyOS：`Chunithm-Mobile-0.5.1-harmonyos-arm64-signed.hap`（ARM64，已签名）
 
 本页提供简体中文、繁體中文、English 和日本語更新说明。
+
+## 皮肤制作器示例
+
+- [0.5.1 可导入示例皮肤包](releases/CHUNITHM-Mobile-SkinStudio-Example-0.5.1.zip)
+- [AI 皮肤创作提示词](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.zh-CN.md) · [English](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.en.md) · [日本語](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.ja.md)
+
+示例包包含真实可读的音符、轨道、判定、特效、Live2D 和界面音效资源。音乐本体仍由歌曲包提供。
