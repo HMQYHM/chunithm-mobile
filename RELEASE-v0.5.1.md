@@ -72,3 +72,13 @@
 - [AI 皮肤创作提示词](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.zh-CN.md) · [English](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.en.md) · [日本語](docs/skin-studio/AI-SKIN-PROMPT-0.5.1.ja.md)
 
 示例包包含真实可读的音符、轨道、判定、特效、Live2D 和界面音效资源。音乐本体仍由歌曲包提供。
+
+## 0.5.1 后续补充
+
+- Skin Studio 增加“完整音符演示”模式，直接读取当前皮肤包中的真实 PNG 资源，覆盖 TAP、ExTAP、HOLD、SLIDE、FLICK、地雷、AIR、AIR 长条头尾与动作资源。
+- 编辑器测试套件已通过 18 项测试，示例皮肤 ZIP 已完成完整性与资源引用检查。
+
+## 0.5.1 Follow-up
+
+- Skin Studio now includes a Full Note Demo that reads the active skin package's real PNG assets for TAP, ExTAP, HOLD, SLIDE, FLICK, mines, AIR, AIR-hold heads and tails, and AIR actions.
+- The editor test suite passes all 18 tests. The sample skin ZIP has passed archive-integrity and asset-reference checks.
